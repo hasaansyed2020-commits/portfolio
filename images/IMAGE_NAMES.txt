@@ -1,0 +1,25 @@
+📸 IMAGES DIRECTORY - Add Your Images Here
+================================================
+
+Add the following images to this "images" folder:
+
+1. PROFILE PICTURE:
+   ✓ profile.jpg  (or profile.png)
+   - Your professional photo
+   - Size: 500x500px recommended
+   - Square format
+
+2. PROJECT IMAGES:
+   ✓ amal-app.jpg
+   ✓ ai-sdlc.jpg
+   ✓ dot-app.jpg
+   ✓ mashoor-app.jpg
+   ✓ feelpro.jpg
+   ✓ additional.jpg
+   - Size: 800x600px recommended
+   - Format: JPG or PNG
+
+================================================
+Total: 7 images needed
+
+After adding images here, I will update the website to use them.
